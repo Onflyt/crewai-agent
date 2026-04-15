@@ -1,0 +1,17 @@
+[project]
+name = "onflyt-crewai-agent"
+version = "0.1.0"
+description = "CrewAI multi-agent template for Onflyt - Agent crews working together"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "crewai>=0.80.0",
+    "crewai-tools>=0.14.0",
+    "fastapi>=0.115.0",
+    "uvicorn>=0.30.0",
+    "pydantic>=2.9.0",
+    "httpx>=0.28.0",
+]
+
+[project.scripts]
+dev = "uvicorn src.main:app --reload --port 8080 --env-file .env"
+start = "uvicorn src.main:app --host 0.0.0.0 --port 8080 --env-file .env"

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://onflyt.com/schema.json",
+  "name": "my-crewai-agent",
+  "framework": "python",
+  "runtime": "agentic",
+  "startCommand": "uvicorn src.main:app --host 0.0.0.0 --port 8080",
+  "agent": {
+    "type": "crewai",
+    "framework": "crewai",
+    "model": "gpt-4o",
+    "agents": ["researcher", "analyst", "writer", "editor"]
+  },
+  "envVars": ["OPENAI_API_KEY", "USE_OLLAMA", "MODEL", "SERPER_API_KEY"]
+}
